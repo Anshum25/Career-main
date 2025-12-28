@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+*.sqlite3
+*.pyenv
+# Node
+node_modules/
+dist/
+package-lock.json
+# macOS
+.DS_Store
+# IDE
+.vscode/
+.idea/
+# env
+.env

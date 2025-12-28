@@ -1,0 +1,14 @@
+{
+  "name": "hume-tts-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "humeProxy.js",
+  "scripts": {
+    "start": "node humeProxy.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "hume": "^2.8.0",
+    "dotenv": "^16.0.3"
+  }
+}

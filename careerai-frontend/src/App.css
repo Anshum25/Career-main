@@ -1,0 +1,32 @@
+/* Full width layout styles */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove any default margins and padding */
+.container {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Ensure full width for all main sections */
+main {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
